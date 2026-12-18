@@ -3,8 +3,8 @@
 
 ## count
 ```
-all: 14211
-reward: 14141
+all: 14369
+reward: 14299
 ```
 ### ![visitors](https://visitor-badge.glitch.me/badge?page_id=lingeringsound.10007&left_color=green&right_color=red)
 
