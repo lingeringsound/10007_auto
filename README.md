@@ -3,8 +3,8 @@
 
 ## 统计
 ```
-完整版累积拦截域名: 26207
-保留广告奖励累积拦截域名: 26137
+完整版累积拦截域名: 28369
+保留广告奖励累积拦截域名: 28299
 ```
 ## 访问量 : ![visitors](https://visitor-badge.glitch.me/badge?page_id=lingeringsound.10007_auto&left_color=green&right_color=red)
 
