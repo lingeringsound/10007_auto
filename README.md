@@ -1,9 +1,9 @@
 ## 去广告订阅自动更新
 ## [English](./README_en.md)
 
-## 统计 (2026-12-25 03:50:11)
+## 统计 (2026-12-25 13:01:08)
 ```
-累积拦截域名: 41615
+累积拦截域名: 41599
 ```
 ## 访问量 : ![visitors](https://visitor-badge.glitch.me/badge?page_id=lingeringsound.10007_auto&left_color=green&right_color=red)
 
