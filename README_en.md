@@ -3,7 +3,7 @@
 
 ## count
 ```
-All of rules: 41636
+All of rules: 41675
 ```
 
 ## SwitchHosts
